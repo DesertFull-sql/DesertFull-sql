@@ -1,16 +1,22 @@
-## Hi there 👋
+<h1 align="center">Приветствую гость, я DesertFull-sql</h1>
 
-<!--
-**DesertFull-sql/DesertFull-sql** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<table align="center">
+  <tr>
+    <td align="center">
+      <img src="https://streak-stats.demolab.com?user=DesertFull-sql&theme=radical" />
+    </td>
+    <td align="right">
+      <img src="bleach-kyoraku.gif" width="240" />
+    </td>
+  </tr>
+</table>
 
-Here are some ideas to get you started:
+<h2 align="center">Мой стек технологий</h2>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,git,postgres,sqlite,bash,css,html" />
+</p>
+
+<p align="center">
+  <img src="shunsui-anime.gif" width="300" />
+</p>
