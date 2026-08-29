@@ -1,11 +1,1 @@
-<h1 align="center">Приветствую гость, я DesertFull-sql</h1>
-
-<h2 align="center">Мой стек технологий</h2>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,git,postgres,sqlite,bash,css,html" />
-</p>
-
-<p align="center">
-  <img src="shunsui-anime.gif" width="300" />
-</p>
+<img width="2550" height="3300" alt="TECHNICAL_page-0001" src="https://github.com/user-attachments/assets/58128d3a-ab95-42b9-9cb2-542a36b10829" />
